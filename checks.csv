@@ -1,0 +1,24 @@
+check,structure,quantity,exact,frame2d,difference_percent
+1,"Simple beam, uniform load",Midspan deflection (mm),10.10,10.10,0.000
+1,"Simple beam, uniform load",Midspan moment (kN m),45.00,45.00,0.000
+2,"Cantilever, tip load",Tip deflection (mm),86.17,86.17,0.000
+2,"Cantilever, tip load",Fixed-end moment (kN m),120.0,120.0,0.000
+3,"Fixed beam, uniform load",Midspan deflection (mm),2.020,2.020,0.000
+3,"Fixed beam, uniform load",End moment (kN m),30.00,30.00,0.000
+4,"Propped cantilever, uniform load",Reaction at the roller (kN),22.50,22.50,0.000
+4,"Propped cantilever, uniform load",Fixed-end moment (kN m),45.00,45.00,0.000
+5,"Two equal spans, uniform load",Middle reaction (kN),75.00,75.00,0.000
+5,"Two equal spans, uniform load",Moment over the middle support (kN m),45.00,45.00,0.000
+6,"Fixed beam, 10 mm settlement of one end",End moment (kN m),27.85,27.85,0.000
+7,"Bar fixed at both ends, heated by 30 K",Axial compression (kN),387.4,387.4,0.000
+8,"Portal frame, side load at beam level",Base moment (kN m),24.00,24.00,0.000
+8,"Portal frame, side load at beam level",Sway at beam level (mm),5.106,5.106,0.000
+9,"Two-bar truss, vertical load",Bar tension (kN),12.50,12.50,0.000
+9,"Two-bar truss, vertical load",Joint deflection (mm),0.07261,0.07261,0.000
+10,Column buckling,"Critical load, pinned-pinned (kN)",10309,10309,0.003
+10,Column buckling,"Critical load, fixed-free (kN)",2577,2577,0.000
+10,Column buckling,"Critical load, fixed-pinned (kN)",21089,21092,0.014
+10,Column buckling,"Critical load, fixed-fixed (kN)",41235,41256,0.051
+11,"Simple beam, natural frequencies",Frequency of bending mode 1 (Hz),27.46,27.46,0.002
+11,"Simple beam, natural frequencies",Frequency of bending mode 2 (Hz),109.8,109.9,0.026
+12,"Cantilever column, natural frequency",First frequency (Hz),22.01,22.01,0.000
