@@ -13,3 +13,11 @@ jobs:
       - run: pip install numpy
       - run: python -m unittest -v
       - run: python checks.py && git diff --exit-code checks.csv
+  matlab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: matlab-actions/setup-matlab@v2
+      - uses: matlab-actions/run-command@v2
+        with:
+          command: cd matlab; runTests

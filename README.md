@@ -57,6 +57,14 @@ python checks.py
 python -m unittest
 ```
 
+The same solver and checks are in the `matlab` folder. `structuralChecks` prints the table:
+
+```matlab
+cd matlab
+structuralChecks
+runTests
+```
+
 <div dir="rtl">
 
 ## راهنمای فارسی
